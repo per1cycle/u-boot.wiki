@@ -5,12 +5,13 @@ Status
 | :---------| :----------- | :-----------| :----|
 | Minimal System | uboot shell/ddr/defconfig/dts/uart/board | Internal |  |
 | Clock | clk | TODO |  |
-| pinctrl |  | TODO |  |
-| reset | | TODO |  |
-| Ram | | TODO |  |
+| Pinctrl | pinctrl | TODO |  |
+| Reset | reset | TODO |  |
+| Ram | ddr | TODO |  |
 | Second program loader | spl | TODO |  |
 | Network | ethernet | TODO |  |
-| MORE | TODO | TODO |  |
+| PCIe |  | TODO |  |
+| USB |  | TODO |  |
 
 
 
