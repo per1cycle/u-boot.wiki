@@ -1,4 +1,4 @@
-# Table of Contents
+# Upstream status:
 1. [lpi3a](#lpi3a)
 2. [bpi-f3](#bpif3)
 
