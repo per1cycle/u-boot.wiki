@@ -23,10 +23,10 @@ Status
 | Component | Related works | Test Result | Note |
 | :---------| :----------- | :-----------| :----|
 | Minimal System | uboot shell/ddr/defconfig/base dt/uart/board | Accept | https://lore.kernel.org/u-boot/20241215-pickup-bpif3-v8-2-c78b96b9927b@gmail.com/ |
-| Clock | clk | Internal | https://github.com/per1cycle/u-boot/tree/test-clk |
+| Clock | clk | Debuging | https://github.com/per1cycle/u-boot/tree/test-clk |
 | Pinctrl | pinctrl | TODO |  |
-| Reset | reset | Internal | https://github.com/per1cycle/u-boot/commits/b4/k1-reset/ |
-| Ram | ddr | Internal |  |
+| Reset | reset | Debuging | https://github.com/per1cycle/u-boot/commits/b4/k1-reset/ |
+| Ram | ddr | Internal | https://groups.io/g/rvlk-share-list/topic/patch_preview_implement/110254136 |
 | Second program loader | spl | TODO |  |
 | Network | ethernet | TODO |  |
 | PCIe |  | TODO |  |
